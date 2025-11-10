@@ -1,16 +1,37 @@
-## Hi there 👋
+# 👋 Hi, I'm Arshia Khabbaz Zadeh  
 
-<!--
-**arshia-kh/arshia-kh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 **Final-year B.Sc. Computer Engineering**  
+Islamic Azad University, Ahvaz Branch (Graduating Feb 2025)
 
-Here are some ideas to get you started:
+💻 **Aspiring MSc Student** in Computer Systems & Cybersecurity (Sweden, Autumn 2026)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 💡 About Me
+I’m passionate about **Cybersecurity**, **Python**, and **Cloud Systems**.  
+I enjoy solving technical challenges and building secure, scalable solutions.  
+
+During my studies, I have:  
+- Completed an internship at *Ahvaz Municipality IT Department*  
+- Earned certificates in *Python* and *Web Design*  
+- Developed small-scale projects in *IoT* and *network security*
+
+---
+
+## 🧠 Skills
+- **Languages:** Python, HTML, CSS, JavaScript, C++  
+- **Fields:** Cybersecurity, Networking, Web Development  
+- **Tools:** Git, Linux, VS Code, MATLAB  
+- **Languages:** English (IELTS 7.0), Persian (Native)
+
+---
+
+## 📂 Featured Projects
+- 🔒 [CyberSec Toolkit (Coming Soon)](https://github.com/arshia-kh)  
+- 🌐 [Portfolio Website](https://arshia-kh.github.io/web-demo)  
+- 🐍 [Python Mini Tools](https://github.com/arshia-kh/python-projects)  
+
+---
+
+📫 **Email:** [arshiya.khabaz@gmail.com](mailto:arshiya.khabaz@gmail.com)  
+🌐 **Portfolio:** [arshia-kh.github.io/web-demo](https://arshia-kh.github.io/web-demo)
