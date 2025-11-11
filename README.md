@@ -1,7 +1,7 @@
 # 👋 Hi, I'm Arshia Khabbaz Zadeh  
 
 🎓 **Final-year B.Sc. Computer Engineering**  
-Islamic Azad University, Ahvaz Branch (Graduating Feb 2025)
+Islamic Azad University, Ahvaz Branch (Graduating Feb 2026)
 
 💻 **Aspiring MSc Student** in Computer Systems & Cybersecurity (Sweden, Autumn 2026)
 
