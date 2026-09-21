@@ -1,37 +1,41 @@
-# 👋 Hi, I'm Arshia Khabbaz Zadeh  
+# 👋 Hi, I'm Arshia Khabbaz Zadeh
 
-🎓 **Final-year B.Sc. Computer Engineering**  
-Islamic Azad University, Ahvaz Branch (Graduating Feb 2026)
+🎓 **B.Sc. Computer Engineering Graduate**  
+💻 **M.Sc. Software Engineering Student** — Islamic Azad University, Ahvaz Branch
 
-💻 **Aspiring MSc Student** in Computer Systems & Cybersecurity (Sweden, Autumn 2026)
+I'm interested in **software development, data, AI, and technology**.  
+I have a foundation in programming, web development, databases, and computer science, and I enjoy learning new technologies through practical projects.
 
----
+## 🛠️ Skills & Technologies
 
-## 💡 About Me
-I’m passionate about **Cybersecurity**, **Python**, and **Cloud Systems**.  
-I enjoy solving technical challenges and building secure, scalable solutions.  
+- Python
+- HTML & CSS
+- JavaScript & PHP — foundational knowledge
+- SQL & Database Fundamentals
+- Microsoft Office
+- CapCut & Video Editing
+- GitHub
 
-During my studies, I have:  
-- Completed an internship at *Ahvaz Municipality IT Department*  
-- Earned certificates in *Python* and *Web Design*  
-- Developed small-scale projects in *IoT* and *network security*
+## 📚 Education
 
----
+**M.Sc. Software Engineering**  
+Islamic Azad University, Ahvaz Branch  
+2026 – Present
 
-## 🧠 Skills
-- **Languages:** Python, HTML, CSS, JavaScript, C++  
-- **Fields:** Cybersecurity, Networking, Web Development  
-- **Tools:** Git, Linux, VS Code, MATLAB  
-- **Languages:** English (IELTS 7.0), Persian (Native)
+**B.Sc. Computer Engineering**  
+Islamic Azad University, Ahvaz Branch
 
----
+## 📜 Certifications
 
-## 📂 Featured Projects
-- 🔒 [CyberSec Toolkit (Coming Soon)](https://github.com/arshia-kh)  
-- 🌐 [Portfolio Website](https://arshia-kh.github.io/web-demo)  
-- 🐍 [Python Mini Tools](https://github.com/arshia-kh/python-projects)  
+- IELTS Academic — Band 7.0
+- Python Programming Certificate
+- Web Design Certificate
 
----
+## 🌍 Languages
 
-📫 **Email:** [arshiya.khabaz@gmail.com](mailto:arshiya.khabaz@gmail.com)  
-🌐 **Portfolio:** [arshia-kh.github.io/web-demo](https://arshia-kh.github.io/web-demo)
+- Persian — Native
+- English — Advanced (IELTS Academic 7.0)
+
+## 🔗 Portfolio
+
+[Visit my portfolio](https://arshia-kh.github.io/web-demo/)
